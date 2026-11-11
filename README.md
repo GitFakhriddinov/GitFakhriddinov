@@ -5,7 +5,7 @@ I build data systems and product analytics for **AlifMobi**, a fintech super-app
 
 **What I work on**
 
-- 🧪 **Experimentation:** an internal A/B testing platform, plus experiment funnels in ClickHouse (`windowFunnel()` at session grain)
+- 🧪 **Experimentation:** an internal A/B testing platform, plus experiment funnels in ClickHouse
 - 🩺 **Dr. Dag:** an always-on agent that diagnoses failing Airflow DAGs and opens draft fix PRs, with weekly repo reviews and monthly digests. Open-source rewrite: [dr-dag](https://github.com/GitFakhriddinov/dr-dag)
 - 🚨 **Alerting:** merchant-sales anomaly alerts (moving average + week-over-week logic), delivered to Telegram via Airflow
 - 📊 **Product & credit analytics:** card issuance/activation funnels on AppsFlyer data, retention cohorts, SME credit vintage / NPL analysis
