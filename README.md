@@ -1,5 +1,3 @@
-### Hi, I'm Bakhtiyor 
-
 Data Analyst moving into **analytics engineering** at [Alif](https://alif.uz), a fintech ecosystem in Uzbekistan.
 
 `SQL` `ClickHouse` `PostgreSQL` `Airflow` `Airbyte` `Kafka` `Python` `Metabase` `AppsFlyer` `Docker` `Claude / MCP`
