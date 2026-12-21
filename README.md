@@ -1,6 +1,6 @@
 Data Analyst moving into **analytics engineering** at [Alif](https://alif.uz), a fintech ecosystem in Uzbekistan.
 
-`SQL` `ClickHouse` `PostgreSQL` `Airflow` `Kafka` `Python` `Metabase` `AppsFlyer` `Docker` `Claude / MCP`
+`SQL` `ClickHouse` `PostgreSQL` `Airflow` `Kafka` `Python` `Metabase` `Docker` `Claude / MCP`
 
 **Public projects**
 
